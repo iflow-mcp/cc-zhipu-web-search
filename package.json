@@ -1,5 +1,5 @@
 {
-  "name": "cc-zhipu-web-search",
+  "name": "@iflow-mcp/cc-zhipu-web-search",
   "version": "1.0.0",
   "description": "通过智谱 Web Search API 进行网页检索",
   "type": "module",
